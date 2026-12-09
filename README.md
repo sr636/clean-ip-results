@@ -19,3 +19,9 @@
 - `us-final.txt`：终选清单（文字版，含备注）
 - `us-final-sub.txt`：终选订阅（base64）
 - `us-final-cfdata.txt`：CFData-WEB 非标模式测试文件（`IP 端口`）
+
+## AS14 哥伦比亚大学采样
+
+- `as14-128-59-report.md`：128.59.0.0/16 采样报告（每 /24 抽 1 个，共 256 个，256/256 通过，欺诈分全 0）
+- `as14-128-59-pass-cfdata.txt`：256 个 IP 的 CFData 测试文件（`IP 443`）
+- 注意：只是裸 IP、只过质量关，未实测 vless 可用性；每 /24 只取 1 个点，不能代表整个 /16。
